@@ -1,16 +1,22 @@
-## Hi there 👋
+RM
+Hey, I'm RM 👋
+AI Engineer & Software Developer
 
-<!--
-**rm3011/rm3011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building software. Exploring intelligence. Learning by doing.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ABOUT ME
+- Computer Science undergraduate
+- Interested in AI engineering and backend systems
+- Building practical software projects
+  
+  TECH STACK
+  Java
+  Python
+  JavaScript
+  TypeScript
+  Spring Boot
+  FastAPI
+  React
+  Git
+  
+  GitHub · LinkedIn · Portfolio
