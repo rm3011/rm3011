@@ -1,4 +1,3 @@
-RM
 Hey, I'm RM 👋
 AI Engineer & Software Developer
 
